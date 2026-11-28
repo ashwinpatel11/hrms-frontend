@@ -1,0 +1,845 @@
+/* =========================================================
+   COMPANY PAGE
+========================================================= */
+
+.company-page {
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+.company-page-row {
+    min-height: 100vh;
+}
+
+.company-sidebar {
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.company-main {
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+.company-content {
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   TOP HEADER
+========================================================= */
+
+.company-top-header {
+    height: 68px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 28px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   TOP SEARCH
+========================================================= */
+
+.company-top-search {
+    width: 270px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+
+    background: #f8f9fb;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 7px;
+
+    padding: 0 10px;
+}
+
+.company-search-icon {
+    font-size: 19px;
+    color: #777;
+}
+
+.company-top-search input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+    color: #333;
+}
+
+.company-top-search input::placeholder {
+    color: #a2a5ab;
+}
+
+.company-search-shortcut {
+    font-size: 11px;
+
+    color: #555;
+
+    white-space: nowrap;
+
+    background: #ffffff;
+
+    border-radius: 4px;
+
+    padding: 3px 5px;
+}
+
+
+/* =========================================================
+   HEADER LINKS
+========================================================= */
+
+.company-header-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+    margin-left: 25px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.company-header-links span {
+    cursor: pointer;
+}
+
+.company-header-links span:hover {
+    color: #111;
+}
+
+
+/* =========================================================
+   HEADER RIGHT
+========================================================= */
+
+.company-header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+.company-header-icon {
+    font-size: 18px;
+
+    color: #555;
+
+    cursor: pointer;
+}
+
+.company-user-profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+}
+
+.company-user-avatar {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dceee9;
+
+    color: #267a67;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.company-dropdown-arrow {
+    font-size: 15px;
+
+    color: #555;
+}
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.company-page-container {
+    padding: 27px 30px 35px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.company-page-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+}
+
+.company-page-header h1 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: #20242a;
+}
+
+.company-page-header p {
+    margin: 5px 0 0;
+
+    font-size: 12px;
+
+    color: #8a8f98;
+}
+
+
+/* =========================================================
+   PAGE ACTIONS
+========================================================= */
+
+.company-page-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.company-download-btn,
+.company-add-btn {
+    height: 38px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 15px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+/* Download */
+
+.company-download-btn {
+    background: #ffffff;
+
+    color: #3e4248;
+
+    border: 1px solid #dfe2e6;
+}
+
+.company-download-btn span {
+    margin-right: 6px;
+
+    font-size: 15px;
+}
+
+
+/* Add */
+
+.company-add-btn {
+    background: #19b875;
+
+    border: 1px solid #19b875;
+
+    color: #ffffff;
+
+    text-decoration: none;
+}
+
+.company-add-btn span {
+    margin-right: 5px;
+
+    font-size: 17px;
+}
+
+.company-add-btn:hover {
+    background: #149c63;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   FILTER SECTION
+========================================================= */
+
+.company-filter-section {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    margin-bottom: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+}
+
+
+/* =========================================================
+   COMPANY SEARCH
+========================================================= */
+
+.company-list-search {
+    width: 270px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    padding: 0 11px;
+}
+
+.company-list-search > span {
+    color: #777;
+
+    font-size: 18px;
+}
+
+.company-list-search input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.company-list-search input::placeholder {
+    color: #999;
+}
+
+
+/* =========================================================
+   FILTER BUTTONS
+========================================================= */
+
+.company-filter-btn {
+    min-width: 150px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 0 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    color: #444;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.company-filter-btn:hover {
+    background: #fafafa;
+
+    border-color: #cfd3d8;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.company-table-card {
+    background: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+
+    overflow-x: auto;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.company-list-table {
+    width: 100%;
+
+    min-width: 1200px;
+
+    border-collapse: collapse;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.company-list-table thead {
+    background: #fafbfc;
+}
+
+.company-list-table thead th {
+    height: 48px;
+
+    padding: 0 14px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    text-align: left;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    color: #858a92;
+
+    white-space: nowrap;
+
+    text-transform: uppercase;
+}
+
+
+/* Checkbox */
+
+.company-check-column {
+    width: 42px;
+}
+
+.company-list-table input[type="checkbox"] {
+    width: 14px;
+
+    height: 14px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.company-list-table tbody tr {
+    height: 65px;
+
+    transition: background 0.15s ease;
+}
+
+.company-list-table tbody tr:hover {
+    background: #fafcfc;
+}
+
+.company-list-table tbody td {
+    padding: 10px 14px;
+
+    border-bottom: 1px solid #f0f1f2;
+
+    font-size: 12px;
+
+    color: #454950;
+
+    white-space: nowrap;
+
+    vertical-align: middle;
+}
+
+.company-list-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   COMPANY ID
+========================================================= */
+
+.company-id {
+    color: #777 !important;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   COMPANY NAME
+========================================================= */
+
+.company-name-wrapper {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.company-avatar {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e2f2ed;
+
+    color: #26956f;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.company-name {
+    color: #272b30;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.company-code-small {
+    margin-top: 3px;
+
+    color: #9a9da2;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   COMPANY CODE
+========================================================= */
+
+.company-code {
+    color: #666 !important;
+
+    font-size: 11px !important;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   COMPANY TYPE BADGE
+========================================================= */
+
+.company-type-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 5px 9px;
+
+    border-radius: 15px;
+
+    background: #f0f4ff;
+
+    color: #506aa0;
+
+    font-size: 10px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   EMAIL
+========================================================= */
+
+.company-email {
+    color: #777 !important;
+
+    font-size: 11px !important;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.company-status-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 55px;
+
+    padding: 5px 10px;
+
+    border-radius: 14px;
+
+    background: #e4f8ef;
+
+    color: #20a66d;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ACTION
+========================================================= */
+
+.company-action-btn {
+    width: 27px;
+    height: 27px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 5px;
+
+    background: #3178dc;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    line-height: 1;
+}
+
+.company-action-btn:hover {
+    background: #2566bd;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   NO DATA
+========================================================= */
+
+.company-no-data {
+    padding: 45px !important;
+
+    text-align: center !important;
+
+    color: #999 !important;
+
+    font-size: 13px !important;
+}
+
+
+/* =========================================================
+   TABLE FOOTER
+========================================================= */
+
+.company-table-footer {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 14px 5px;
+
+    font-size: 11px;
+
+    color: #888;
+}
+
+.company-pagination {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+.company-pagination button {
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 5px;
+
+    color: #666;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.company-pagination button.active {
+    background: #19b875;
+
+    border-color: #19b875;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .company-header-links {
+        gap: 15px;
+    }
+
+    .company-top-search {
+        width: 220px;
+    }
+
+    .company-filter-section {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .company-page-container {
+        padding: 20px 15px;
+    }
+
+    .company-top-header {
+        padding: 0 15px;
+    }
+
+    .company-header-links {
+        display: none;
+    }
+
+    .company-page-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .company-page-actions {
+        width: 100%;
+    }
+
+    .company-download-btn,
+    .company-add-btn {
+        flex: 1;
+    }
+
+    .company-list-search {
+        width: 100%;
+    }
+
+    .company-filter-btn {
+        flex: 1;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .company-top-search {
+        width: 170px;
+    }
+
+    .company-header-right {
+        gap: 8px;
+    }
+
+    .company-header-icon {
+        display: none;
+    }
+
+    .company-page-header h1 {
+        font-size: 20px;
+    }
+}

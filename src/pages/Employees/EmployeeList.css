@@ -1,0 +1,852 @@
+/* =========================================================
+   EMPLOYEE PAGE
+========================================================= */
+
+.employee-page {
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+.employee-page-row {
+    min-height: 100vh;
+}
+
+.employee-sidebar {
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.employee-main {
+    min-height: 100vh;
+    background: #f7f8fa;
+}
+
+.employee-content {
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   TOP HEADER
+========================================================= */
+
+.employee-top-header {
+    height: 68px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 28px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   TOP SEARCH
+========================================================= */
+
+.employee-top-search {
+    width: 270px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+
+    background: #f8f9fb;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 7px;
+
+    padding: 0 10px;
+}
+
+.employee-search-icon {
+    font-size: 19px;
+    color: #777;
+}
+
+.employee-top-search input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.employee-top-search input::placeholder {
+    color: #a2a5ab;
+}
+
+.employee-search-shortcut {
+    font-size: 11px;
+
+    color: #555;
+
+    white-space: nowrap;
+
+    background: #ffffff;
+
+    border-radius: 4px;
+
+    padding: 3px 5px;
+}
+
+
+/* =========================================================
+   HEADER LINKS
+========================================================= */
+
+.employee-header-links {
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+
+    margin-left: 25px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.employee-header-links span {
+    cursor: pointer;
+}
+
+.employee-header-links span:hover {
+    color: #111;
+}
+
+
+
+.employee-action-btn {
+    width: 27px;
+    height: 27px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 5px;
+
+    background: #3178dc;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    line-height: 1;
+}
+
+.employee-action-btn:hover {
+    background: #2566bd;
+
+    color: #ffffff;
+}
+
+
+
+/* =========================================================
+   HEADER RIGHT
+========================================================= */
+
+.employee-header-right {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.employee-header-icon {
+    font-size: 18px;
+
+    color: #555;
+
+    cursor: pointer;
+}
+
+.employee-user-profile {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+.employee-user-avatar {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dceee9;
+
+    color: #267a67;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.employee-dropdown-arrow {
+    font-size: 15px;
+
+    color: #555;
+}
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.employee-page-container {
+    padding: 27px 30px 35px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.employee-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+}
+
+.employee-page-header h1 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: #20242a;
+}
+
+.employee-page-header p {
+    margin: 5px 0 0;
+
+    font-size: 12px;
+
+    color: #8a8f98;
+}
+
+
+/* =========================================================
+   PAGE ACTIONS
+========================================================= */
+
+.employee-page-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.employee-download-btn,
+.employee-add-btn {
+    height: 38px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 15px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.employee-download-btn {
+    background: #ffffff;
+
+    color: #3e4248;
+
+    border: 1px solid #dfe2e6;
+}
+
+.employee-download-btn span {
+    margin-right: 6px;
+
+    font-size: 15px;
+}
+
+.employee-add-btn {
+    background: #19b875;
+
+    border: 1px solid #19b875;
+
+    color: #ffffff;
+
+    text-decoration: none;
+}
+
+.employee-add-btn span {
+    margin-right: 5px;
+
+    font-size: 17px;
+}
+
+.employee-add-btn:hover {
+    background: #149c63;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   FILTER SECTION
+========================================================= */
+
+.employee-filter-section {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    margin-bottom: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+}
+
+
+/* =========================================================
+   EMPLOYEE SEARCH
+========================================================= */
+
+.employee-list-search {
+    width: 270px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    padding: 0 11px;
+}
+
+.employee-list-search > span {
+    color: #777;
+
+    font-size: 18px;
+}
+
+.employee-list-search input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+
+    color: #333;
+}
+
+.employee-list-search input::placeholder {
+    color: #999;
+}
+
+
+/* =========================================================
+   FILTER BUTTONS
+========================================================= */
+
+.employee-filter-btn {
+    min-width: 145px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 0 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    color: #444;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.employee-filter-btn:hover {
+    background: #fafafa;
+
+    border-color: #cfd3d8;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.employee-table-card {
+    background: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+
+    overflow-x: auto;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.employee-list-table {
+    width: 100%;
+
+    min-width: 950px;
+
+    border-collapse: collapse;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.employee-list-table thead {
+    background: #fafbfc;
+}
+
+.employee-list-table thead th {
+    height: 48px;
+
+    padding: 0 14px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    text-align: left;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    color: #858a92;
+
+    white-space: nowrap;
+
+    text-transform: uppercase;
+}
+
+
+/* Checkbox */
+
+.employee-check-column {
+    width: 42px;
+}
+
+.employee-list-table input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.employee-list-table tbody tr {
+    height: 65px;
+
+    transition: background 0.15s ease;
+}
+
+.employee-list-table tbody tr:hover {
+    background: #fafcfc;
+}
+
+.employee-list-table tbody td {
+    padding: 10px 14px;
+
+    border-bottom: 1px solid #f0f1f2;
+
+    font-size: 12px;
+
+    color: #454950;
+
+    white-space: nowrap;
+
+    vertical-align: middle;
+}
+
+.employee-list-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   EMPLOYEE ID
+========================================================= */
+
+.employee-id {
+    color: #777 !important;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   EMPLOYEE NAME
+========================================================= */
+
+.employee-name-wrapper {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.employee-avatar {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e2f2ed;
+
+    color: #26956f;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.employee-name {
+    color: #272b30;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.employee-role-small {
+    margin-top: 3px;
+
+    color: #9a9da2;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   EMAIL
+========================================================= */
+
+.employee-email {
+    color: #777 !important;
+
+    font-size: 11px !important;
+}
+
+
+/* =========================================================
+   ROLE BADGE
+========================================================= */
+
+.employee-role-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 5px 9px;
+
+    border-radius: 15px;
+
+    background: #f0f4ff;
+
+    color: #506aa0;
+
+    font-size: 10px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.employee-status-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 55px;
+
+    padding: 5px 10px;
+
+    border-radius: 14px;
+
+    background: #e4f8ef;
+
+    color: #20a66d;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ACTION
+========================================================= */
+
+.employee-action-btn {
+    width: 27px;
+    height: 27px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 5px;
+
+    background: #3178dc;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    line-height: 1;
+}
+
+.employee-action-btn:hover {
+    background: #2566bd;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   NO DATA
+========================================================= */
+
+.employee-no-data {
+    padding: 45px !important;
+
+    text-align: center !important;
+
+    color: #999 !important;
+
+    font-size: 13px !important;
+}
+
+
+/* =========================================================
+   TABLE FOOTER
+========================================================= */
+
+.employee-table-footer {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 14px 5px;
+
+    font-size: 11px;
+
+    color: #888;
+}
+
+.employee-pagination {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+.employee-pagination button {
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 5px;
+
+    color: #666;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.employee-pagination button.active {
+    background: #19b875;
+
+    border-color: #19b875;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .employee-header-links {
+        gap: 15px;
+    }
+
+    .employee-top-search {
+        width: 220px;
+    }
+
+    .employee-filter-section {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .employee-page-container {
+        padding: 20px 15px;
+    }
+
+    .employee-top-header {
+        padding: 0 15px;
+    }
+
+    .employee-header-links {
+        display: none;
+    }
+
+    .employee-page-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .employee-page-actions {
+        width: 100%;
+    }
+
+    .employee-download-btn,
+    .employee-add-btn {
+        flex: 1;
+    }
+
+    .employee-list-search {
+        width: 100%;
+    }
+
+    .employee-filter-btn {
+        flex: 1;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .employee-top-search {
+        width: 170px;
+    }
+
+    .employee-header-right {
+        gap: 8px;
+    }
+
+    .employee-header-icon {
+        display: none;
+    }
+
+    .employee-page-header h1 {
+        font-size: 20px;
+    }
+
+}

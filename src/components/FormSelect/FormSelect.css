@@ -1,0 +1,12 @@
+.select-input-invalid-feedback {
+  border-radius: 0.625rem !important;
+  border-color: var(--bs-danger) !important;
+  border-width: 1px !important;
+  border-style: solid;
+
+  position: absolute;
+  left: -1px;
+  top: 0px;
+  height: 102%;
+  width: 100.3%;
+}

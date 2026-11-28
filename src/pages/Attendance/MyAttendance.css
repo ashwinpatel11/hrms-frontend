@@ -1,0 +1,778 @@
+/* =====================================================
+   ATTENDANCE PAGE
+===================================================== */
+
+.attendance-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow-x: hidden;
+}
+
+.attendance-page-row {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 !important;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.attendance-sidebar {
+    padding: 0 !important;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.attendance-main {
+    padding: 0 !important;
+    min-width: 0;
+}
+
+.attendance-content {
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+
+    padding: 34px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   ATTENDANCE CARD
+===================================================== */
+
+.attendance-card {
+    width: 100%;
+    max-width: none;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   CALENDAR
+===================================================== */
+
+.attendance-calendar {
+    width: 100%;
+
+    padding: 22px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   WEEK DAYS
+===================================================== */
+
+.calendar-weekdays {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+
+    width: 100%;
+
+    gap: 8px;
+
+    margin-bottom: 8px;
+
+    box-sizing: border-box;
+}
+
+.calendar-weekdays div {
+    width: 100%;
+    min-width: 0;
+
+    padding: 10px 5px;
+
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    color: #6b7280;
+
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   CALENDAR GRID
+===================================================== */
+
+.calendar-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+
+    width: 100%;
+
+    gap: 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CALENDAR DAY
+===================================================== */
+/* =====================================================
+   CALENDAR DAY - BASE DESIGN
+===================================================== */
+
+.calendar-day {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-height: 82px;
+
+    padding: 10px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+
+    font-family: inherit;
+}
+
+
+/* =====================================================
+   NORMAL DAY HOVER
+===================================================== */
+
+.calendar-day:not(.empty):hover {
+    background: #f8fafc;
+
+    border-color: #93c5fd;
+
+    box-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.06);
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   EMPTY DAY
+===================================================== */
+
+.calendar-day.empty {
+    border: none;
+
+    background: transparent;
+
+    cursor: default;
+
+    box-shadow: none;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   DAY NUMBER
+===================================================== */
+
+.calendar-day-number {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 20px;
+
+    color: #374151;
+}
+
+
+/* =====================================================
+   PRESENT DAY
+===================================================== */
+
+.calendar-day.present {
+    background: #f0fdf4;
+
+    border-color: #bbf7d0;
+}
+
+.calendar-day.present
+.calendar-day-number {
+    color: #166534;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   PRESENT HOVER
+===================================================== */
+
+.calendar-day.present:hover {
+    background: #dcfce7;
+
+    border-color: #86efac;
+}
+
+
+/* =====================================================
+   ABSENT DAY
+===================================================== */
+
+.calendar-day.absent {
+    background: #fef2f2;
+
+    border-color: #fecaca;
+}
+
+.calendar-day.absent
+.calendar-day-number {
+    color: #991b1b;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   ABSENT HOVER
+===================================================== */
+
+.calendar-day.absent:hover {
+    background: #fee2e2;
+
+    border-color: #fca5a5;
+}
+
+
+/* =====================================================
+   SELECTED DAY
+===================================================== */
+
+.calendar-day.selected {
+    border: 2px solid #2563eb;
+
+    background: #eff6ff;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+    transform: none;
+}
+
+.calendar-day.selected
+.calendar-day-number {
+    color: #1d4ed8;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   SELECTED + PRESENT
+===================================================== */
+
+.calendar-day.selected.present {
+    background: #eff6ff;
+
+    border: 2px solid #2563eb;
+}
+
+.calendar-day.selected.present
+.calendar-day-number {
+    color: #1d4ed8;
+}
+
+
+/* =====================================================
+   SELECTED + ABSENT
+===================================================== */
+
+.calendar-day.selected.absent {
+    background: #eff6ff;
+
+    border: 2px solid #2563eb;
+}
+
+.calendar-day.selected.absent
+.calendar-day-number {
+    color: #1d4ed8;
+}
+
+
+/* =====================================================
+   TODAY
+===================================================== */
+
+.calendar-day.today {
+    box-shadow:
+        inset 0 0 0 2px #2563eb;
+}
+
+
+/* =====================================================
+   TODAY + SELECTED
+===================================================== */
+
+.calendar-day.today.selected {
+    border: 2px solid #2563eb;
+
+    background: #eff6ff;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =====================================================
+   CALENDAR STATUS BADGE
+===================================================== */
+
+.calendar-status {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 12px;
+
+    padding: 4px 8px;
+
+    border-radius: 12px;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   PRESENT BADGE
+===================================================== */
+
+.present-status {
+    background: #dcfce7;
+
+    color: #166534;
+
+    border: 1px solid #bbf7d0;
+}
+
+
+/* =====================================================
+   ABSENT BADGE
+===================================================== */
+
+.absent-status {
+    background: #fee2e2;
+
+    color: #991b1b;
+
+    border: 1px solid #fecaca;
+}
+
+
+/* =====================================================
+   CALENDAR LEGEND
+===================================================== */
+
+.calendar-legend {
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+    margin-top: 18px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #f1f5f9;
+
+    font-size: 12px;
+
+    color: #6b7280;
+}
+
+.calendar-legend div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+/* =====================================================
+   LEGEND DOT
+===================================================== */
+
+.legend-dot {
+    width: 9px;
+
+    height: 9px;
+
+    display: inline-block;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   PRESENT LEGEND
+===================================================== */
+
+.present-dot {
+    background: #22c55e;
+}
+
+
+/* =====================================================
+   ABSENT LEGEND
+===================================================== */
+
+.absent-dot {
+    background: #ef4444;
+}
+
+
+/* =====================================================
+   TODAY LEGEND
+===================================================== */
+
+.today-dot {
+    background: #2563eb;
+}
+
+
+/* =====================================================
+   SELECTED ATTENDANCE SECTION
+===================================================== */
+
+.selected-attendance-section {
+    width: 100%;
+
+    padding: 22px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   SELECTED ATTENDANCE HEADER
+===================================================== */
+
+.selected-attendance-header {
+    margin-bottom: 18px;
+}
+
+.selected-attendance-header h3 {
+    margin: 0 0 5px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: #111827;
+}
+
+.selected-attendance-header p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: #6b7280;
+}
+
+
+/* =====================================================
+   SELECTED ATTENDANCE GRID
+===================================================== */
+
+.selected-attendance-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            4,
+            minmax(0, 1fr)
+        );
+
+    width: 100%;
+
+    gap: 14px;
+}
+
+
+/* =====================================================
+   DETAIL CARD
+===================================================== */
+
+.selected-detail-card {
+    min-width: 0;
+
+    padding: 18px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+.selected-detail-card span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 12px;
+
+    color: #6b7280;
+}
+
+.selected-detail-card strong {
+    display: block;
+
+    font-size: 17px;
+
+    color: #374151;
+}
+
+
+/* =====================================================
+   PRESENT DETAIL
+===================================================== */
+
+.detail-present {
+    color: #15803d !important;
+}
+
+
+/* =====================================================
+   ABSENT DETAIL
+===================================================== */
+
+.detail-absent {
+    color: #dc2626 !important;
+}
+
+
+/* =====================================================
+   NO ATTENDANCE
+===================================================== */
+
+.no-date-attendance {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    border: 1px dashed #d1d5db;
+
+    border-radius: 8px;
+
+    background: #f9fafb;
+}
+
+.no-date-icon {
+    margin-bottom: 10px;
+
+    font-size: 30px;
+}
+
+.no-date-attendance h4 {
+    margin: 0 0 6px;
+
+    font-size: 15px;
+
+    color: #374151;
+}
+
+.no-date-attendance p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: #6b7280;
+}
+
+
+/* =====================================================
+   ATTENDANCE MESSAGE
+===================================================== */
+
+.attendance-message {
+    padding: 40px 20px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    color: #6b7280;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .selected-attendance-grid {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+    .calendar-day {
+        min-height: 70px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .attendance-calendar {
+        padding: 12px;
+    }
+
+    .calendar-grid {
+        gap: 4px;
+    }
+
+    .calendar-weekdays {
+        gap: 4px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 10px;
+
+        padding: 8px 2px;
+    }
+
+    .calendar-day {
+        min-height: 58px;
+
+        padding: 7px;
+    }
+
+    .calendar-day-number {
+        font-size: 12px;
+    }
+
+    .calendar-status {
+        margin-top: 6px;
+
+        font-size: 8px;
+
+        padding: 3px 5px;
+    }
+
+    .calendar-legend {
+        gap: 15px;
+
+        flex-wrap: wrap;
+    }
+
+    .selected-attendance-section {
+        padding: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .selected-attendance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-day {
+        min-height: 50px;
+
+        padding: 6px;
+    }
+
+    .calendar-status {
+        display: none;
+    }
+
+}
+
+
+/* =====================================================
+   SELECTED ATTENDANCE
+===================================================== */
+
+.selected-attendance-section {
+    width: 100%;
+
+    padding: 22px;
+
+    box-sizing: border-box;
+}
+
+.selected-attendance-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    width: 100%;
+
+    gap: 14px;
+}

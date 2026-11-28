@@ -1,0 +1,255 @@
+/* =========================================================
+   PAGE
+========================================================= */
+
+.add-personal-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.add-personal-sidebar {
+    min-height: 100vh;
+}
+
+.add-personal-main {
+    padding: 30px 35px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.add-personal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.add-personal-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.add-personal-header p {
+    margin: 7px 0 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.add-personal-card {
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.add-personal-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #374151;
+    letter-spacing: 0.5px;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.add-personal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 30px;
+    row-gap: 20px;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+    height: 42px;
+    border: 1px solid #d9dee7;
+    border-radius: 6px;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #374151;
+    background: #ffffff;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #9ca3af;
+}
+
+.form-group input:disabled {
+    background: #f3f4f6;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   CHECKBOX
+========================================================= */
+
+.personal-checkbox-section {
+    display: flex;
+    gap: 40px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #eeeeee;
+}
+
+.personal-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #374151;
+}
+
+.personal-checkbox input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.personal-form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #eeeeee;
+}
+
+.personal-cancel-btn,
+.personal-save-btn {
+    height: 42px;
+    padding: 0 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.personal-cancel-btn {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    color: #374151;
+}
+
+.personal-cancel-btn:hover {
+    background: #f3f4f6;
+}
+
+.personal-save-btn {
+    background: #4f46e5;
+    border: 1px solid #4f46e5;
+    color: #ffffff;
+}
+
+.personal-save-btn:hover {
+    background: #4338ca;
+}
+
+.personal-save-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.personal-loading {
+    padding: 50px;
+    font-size: 16px;
+    color: #6b7280;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .add-personal-main {
+        padding: 20px;
+    }
+
+    .add-personal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-checkbox-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .add-personal-header h1 {
+        font-size: 23px;
+    }
+
+    .add-personal-card {
+        padding: 18px;
+    }
+
+    .personal-form-buttons {
+        flex-direction: column-reverse;
+    }
+
+    .personal-cancel-btn,
+    .personal-save-btn {
+        width: 100%;
+    }
+
+}

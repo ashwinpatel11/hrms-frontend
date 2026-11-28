@@ -1,0 +1,12 @@
+.job-item {
+  border-color: #212529 !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.job-item:hover {
+  border-color: #403ff2 !important;
+}
+
+#pageSizeSelect {
+  border-radius: 0.25rem;
+}

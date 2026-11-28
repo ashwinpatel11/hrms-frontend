@@ -1,0 +1,780 @@
+/* =====================================================
+   RECRUITMENT PAGE
+===================================================== */
+
+.hrms-page {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.hrms-content {
+    flex: 1;
+    padding: 30px;
+    margin-left: 250px;
+    min-width: 0;
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.page-header p {
+    margin: 6px 0 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   PRIMARY BUTTON
+===================================================== */
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.primary-button:hover {
+    background: #4338ca;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+/* =====================================================
+   JOB STATISTICS
+===================================================== */
+
+.job-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.stat-title {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    color: #111827;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   TABLE CARD
+===================================================== */
+
+.table-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   TABLE TOOLBAR
+===================================================== */
+
+.table-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table-toolbar h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+.search-input {
+    width: 260px;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    color: #374151;
+    background: #ffffff;
+}
+
+.search-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.10);
+}
+
+.search-input::placeholder {
+    color: #9ca3af;
+}
+
+
+/* =====================================================
+   TABLE RESPONSIVE
+===================================================== */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   RECRUITMENT TABLE
+===================================================== */
+
+.recruitment-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+}
+
+.recruitment-table thead {
+    background: #f9fafb;
+}
+
+.recruitment-table th {
+    padding: 13px 15px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    white-space: nowrap;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.recruitment-table td {
+    padding: 14px 15px;
+    font-size: 13px;
+    color: #374151;
+    border-bottom: 1px solid #f0f1f3;
+    white-space: nowrap;
+}
+
+.recruitment-table tbody tr:hover {
+    background: #fafafa;
+}
+
+.recruitment-table td strong {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   STATUS BADGE
+===================================================== */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* JOB STATUS */
+
+.status-open {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-closed {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* CANDIDATE STATUS */
+
+.status-selected {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-shortlisted {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-interview {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-applied {
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.action-buttons button {
+    border: none;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* VIEW */
+
+.action-view {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.action-view:hover {
+    background: #dbeafe;
+}
+
+
+/* EDIT */
+
+.action-edit {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.action-edit:hover {
+    background: #fde68a;
+}
+
+
+/* DELETE */
+
+.action-delete {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.action-delete:hover {
+    background: #fecaca;
+}
+
+
+/* =====================================================
+   NO DATA
+===================================================== */
+
+.no-data {
+    text-align: center !important;
+    padding: 40px !important;
+    color: #9ca3af !important;
+}
+
+
+/* =====================================================
+   SETTINGS CARD
+===================================================== */
+
+.settings-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   SETTINGS HEADER
+===================================================== */
+
+.settings-header {
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.settings-header h3 {
+    margin: 0;
+    color: #1f2937;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.settings-header p {
+    margin: 6px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   SETTINGS GRID
+===================================================== */
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 40px;
+    padding: 0 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    background: #ffffff;
+    color: #374151;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.10);
+}
+
+
+/* =====================================================
+   SETTING ROW
+===================================================== */
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 20px;
+    border-bottom: 1px solid #f0f1f3;
+}
+
+.setting-row:last-child {
+    border-bottom: none;
+}
+
+.setting-row strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #1f2937;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.setting-row p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   TOGGLE
+===================================================== */
+
+.toggle {
+    position: relative;
+    width: 44px;
+    height: 24px;
+    min-width: 44px;
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+    background: #d1d5db;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.toggle span {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.toggle.active {
+    background: #4f46e5;
+}
+
+.toggle.active span {
+    left: 23px;
+}
+
+
+/* =====================================================
+   SETTINGS FOOTER
+===================================================== */
+
+.settings-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   RESPONSIVE - TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .hrms-content {
+        margin-left: 230px;
+        padding: 25px;
+    }
+
+    .job-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .settings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE - MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .hrms-content {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .page-header h2 {
+        font-size: 22px;
+    }
+
+    .job-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .table-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .search-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .setting-row {
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .hrms-content {
+        padding: 14px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .table-toolbar {
+        padding: 15px;
+    }
+
+    .settings-header {
+        padding: 16px;
+    }
+
+    .settings-grid {
+        padding: 16px;
+    }
+
+    .setting-row {
+        padding: 16px;
+    }
+
+}
+
+/* =====================================================
+   JOB ADD FORM
+===================================================== */
+
+.job-form-card {
+    margin-bottom: 25px;
+}
+
+.required {
+    color: #dc2626;
+    margin-left: 3px;
+}
+
+.form-error {
+    margin-top: 5px;
+    color: #dc2626;
+    font-size: 11px;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 20px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.secondary-button:hover {
+    background: #f9fafb;
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* Common style for View / Edit / Delete */
+
+.action-buttons a,
+.action-buttons button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 60px;
+    height: 32px;
+
+    padding: 0 12px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   VIEW
+========================================= */
+
+.action-view {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.action-view:hover {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+
+/* =========================================
+   EDIT
+========================================= */
+
+.action-edit {
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+}
+
+.action-edit:hover {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* =========================================
+   DELETE
+========================================= */
+
+.action-delete {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.action-delete:hover {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* =========================================
+   BUTTON RESET
+   Required because Delete is <button>
+========================================= */
+
+.action-buttons button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .action-buttons {
+        flex-wrap: wrap;
+    }
+
+    .action-buttons a,
+    .action-buttons button {
+        min-width: 55px;
+        padding: 0 10px;
+        font-size: 12px;
+    }
+    
+}
+
+.recruitment-table th:last-child{
+    text-align: center;
+}

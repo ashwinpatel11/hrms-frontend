@@ -1,0 +1,757 @@
+/* =====================================================
+   LEAVE CREATE PAGE
+===================================================== */
+
+.leave-create-page {
+    min-height: 100vh;
+
+    background: #f8f9fb;
+
+    color: #1f2937;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.leave-create-layout {
+    display: flex;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.leave-create-sidebar {
+    width: 240px;
+
+    min-width: 240px;
+
+    min-height: 100vh;
+
+    background: #ffffff;
+
+    border-right: 1px solid #e8eaed;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.leave-create-main {
+    flex: 1;
+
+    min-width: 0;
+
+    background: #f8f9fb;
+}
+
+
+/* =====================================================
+   TOP HEADER
+===================================================== */
+
+.leave-create-top-header {
+    height: 64px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 28px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e7e9ec;
+}
+
+
+/* Search */
+
+.leave-create-global-search {
+    width: 280px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 11px;
+
+    background: #f7f8fa;
+
+    border: 1px solid #eceef1;
+
+    border-radius: 7px;
+}
+
+
+.leave-create-global-search input {
+    flex: 1;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+
+    color: #4b5563;
+}
+
+
+.leave-create-search-icon {
+    color: #8b9199;
+
+    font-size: 18px;
+}
+
+
+.leave-create-search-shortcut {
+    font-size: 11px;
+
+    color: #8c929a;
+}
+
+
+/* Header Links */
+
+.leave-create-header-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    font-size: 12px;
+
+    color: #333840;
+}
+
+
+.leave-create-header-links span {
+    cursor: pointer;
+}
+
+
+.leave-create-header-links span:hover {
+    color: #159b69;
+}
+
+
+/* Header Right */
+
+.leave-create-header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.leave-create-header-icon {
+    font-size: 18px;
+
+    color: #515760;
+
+    cursor: pointer;
+}
+
+
+.leave-create-user-avatar {
+    width: 31px;
+
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.leave-create-arrow {
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.leave-create-content {
+    padding: 28px 30px 40px;
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.leave-create-page-title {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+}
+
+
+.leave-create-page-title h1 {
+    margin: 0;
+
+    font-size: 23px;
+
+    line-height: 30px;
+
+    font-weight: 650;
+
+    color: #20242a;
+}
+
+
+.leave-create-page-title p {
+    margin: 4px 0 0;
+
+    color: #8a9098;
+
+    font-size: 12px;
+}
+
+
+/* Back Button */
+
+.leave-create-back-button {
+    height: 36px;
+
+    padding: 0 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe2e6;
+
+    border-radius: 6px;
+
+    color: #555b63;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.leave-create-back-button:hover {
+    background: #f4f6f8;
+
+    border-color: #d1d5db;
+}
+
+
+/* =====================================================
+   INFO BOX
+===================================================== */
+
+.leave-create-info-box {
+    min-height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 14px;
+
+    margin-bottom: 16px;
+
+    background: #eaf4ff;
+
+    border: 1px solid #d6eaff;
+
+    border-radius: 6px;
+
+    color: #5181b4;
+
+    font-size: 12px;
+}
+
+
+.leave-create-info-icon {
+    width: 18px;
+
+    height: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-right: 9px;
+
+    border-radius: 50%;
+
+    background: #4f9ce8;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.leave-create-form-card {
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   FORM HEADER
+===================================================== */
+
+.leave-create-form-header {
+    min-height: 72px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 22px;
+
+    border-bottom: 1px solid #edf0f2;
+}
+
+
+.leave-create-form-header h2 {
+    margin: 0;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #272c32;
+}
+
+
+.leave-create-form-header p {
+    margin: 5px 0 0;
+
+    font-size: 11px;
+
+    color: #969ca4;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.leave-create-form {
+    padding: 25px 22px 22px;
+}
+
+
+/* =====================================================
+   FIELD
+===================================================== */
+
+.leave-create-field {
+    margin-bottom: 22px;
+}
+
+
+.leave-create-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #454b53;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.leave-create-field label span {
+    margin-left: 3px;
+
+    color: #e05252;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.leave-create-field select,
+.leave-create-field input[type="date"],
+.leave-create-field textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dfe3e7;
+
+    border-radius: 6px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #3f464e;
+
+    font-size: 12px;
+
+    transition: 0.2s;
+}
+
+
+.leave-create-field select,
+.leave-create-field input[type="date"] {
+    height: 42px;
+
+    padding: 0 12px;
+}
+
+
+.leave-create-field textarea {
+    min-height: 115px;
+
+    padding: 12px;
+
+    resize: vertical;
+
+    line-height: 1.5;
+}
+
+
+.leave-create-field select:focus,
+.leave-create-field input[type="date"]:focus,
+.leave-create-field textarea:focus {
+    border-color: #58a987;
+
+    box-shadow: 0 0 0 2px rgba(22, 166, 111, 0.08);
+}
+
+
+/* Placeholder */
+
+.leave-create-field textarea::placeholder {
+    color: #a3a8ae;
+}
+
+
+/* =====================================================
+   DATE ROW
+===================================================== */
+
+.leave-create-date-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* =====================================================
+   DATE INPUT
+===================================================== */
+
+.leave-create-date-input {
+    position: relative;
+}
+
+
+.leave-create-date-input input {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   NUMBER OF DAYS
+===================================================== */
+
+.leave-create-days-box {
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 0 13px;
+
+    box-sizing: border-box;
+
+    background: #f4faf7;
+
+    border: 1px solid #cfeee0;
+
+    border-radius: 6px;
+}
+
+
+.leave-create-days-box strong {
+    font-size: 16px;
+
+    color: #159b69;
+}
+
+
+.leave-create-days-box span {
+    font-size: 11px;
+
+    color: #6d8a7e;
+}
+
+
+/* =====================================================
+   HELP TEXT
+===================================================== */
+
+.leave-create-field small {
+    display: block;
+
+    margin-top: 7px;
+
+    color: #969ca4;
+
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.leave-create-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #edf0f2;
+}
+
+
+/* Cancel */
+
+.leave-create-cancel-button {
+    height: 38px;
+
+    padding: 0 18px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe2e6;
+
+    border-radius: 6px;
+
+    color: #555b63;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.leave-create-cancel-button:hover {
+    background: #f5f6f7;
+}
+
+
+/* Apply */
+
+.leave-create-submit-button {
+    height: 38px;
+
+    min-width: 120px;
+
+    padding: 0 18px;
+
+    background: #16a66f;
+
+    border: 1px solid #16a66f;
+
+    border-radius: 6px;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.leave-create-submit-button:hover {
+    background: #128d5f;
+
+    border-color: #128d5f;
+}
+
+
+.leave-create-submit-button:disabled,
+.leave-create-cancel-button:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   BOTTOM NOTE
+===================================================== */
+
+.leave-create-note {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 14px;
+
+    padding: 12px 14px;
+
+    color: #8b929a;
+
+    font-size: 10px;
+}
+
+
+.leave-create-note span {
+    color: #16a66f;
+
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .leave-create-header-links {
+        display: none;
+    }
+
+    .leave-create-global-search {
+        width: 240px;
+    }
+
+    .leave-create-content {
+        padding: 22px;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .leave-create-sidebar {
+        width: 70px;
+
+        min-width: 70px;
+    }
+
+    .leave-create-top-header {
+        padding: 0 15px;
+    }
+
+    .leave-create-content {
+        padding: 18px 15px;
+    }
+
+    .leave-create-date-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .leave-create-page-title {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .leave-create-back-button {
+        width: 100%;
+    }
+
+    .leave-create-global-search {
+        width: 180px;
+    }
+
+    .leave-create-header-right {
+        gap: 8px;
+    }
+
+    .leave-create-form {
+        padding: 20px 15px;
+    }
+
+    .leave-create-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .leave-create-cancel-button,
+    .leave-create-submit-button {
+        width: 100%;
+    }
+}

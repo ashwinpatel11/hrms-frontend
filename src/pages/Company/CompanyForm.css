@@ -1,0 +1,787 @@
+
+/* =========================================================
+   COMPANY ADD PAGE
+========================================================= */
+
+.company-add-page {
+    min-height: 100vh;
+    background: #f8f9fb;
+}
+
+.company-add-row {
+    min-height: 100vh;
+}
+
+.company-add-sidebar {
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.company-add-main {
+    min-height: 100vh;
+    background: #f8f9fb;
+}
+
+.company-add-content {
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   TOP HEADER
+========================================================= */
+
+.company-add-top-header {
+    height: 64px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #eeeeee;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 28px;
+}
+
+
+/* Search */
+
+.company-add-search {
+    width: 285px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+
+    background: #f8f9fa;
+
+    border: 1px solid #eeeeee;
+    border-radius: 7px;
+
+    padding: 0 11px;
+}
+
+.company-add-search-icon {
+    color: #777;
+    font-size: 18px;
+}
+
+.company-add-search input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 8px;
+
+    font-size: 12px;
+    color: #333;
+}
+
+.company-add-search input::placeholder {
+    color: #a0a0a0;
+}
+
+.company-add-search-shortcut {
+    font-size: 11px;
+    color: #888;
+}
+
+
+/* Header Links */
+
+.company-add-header-links {
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+
+    font-size: 13px;
+    color: #333;
+}
+
+.company-add-header-links span {
+    cursor: pointer;
+}
+
+
+/* Header Right */
+
+.company-add-header-right {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.company-add-header-icon {
+    font-size: 18px;
+    color: #555;
+
+    cursor: pointer;
+}
+
+.company-add-user-profile {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: #777;
+
+    cursor: pointer;
+}
+
+.company-add-user-avatar {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dff2ed;
+
+    color: #16836b;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.company-add-page-container {
+    padding: 28px 32px 40px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.company-add-page-header {
+    margin-bottom: 24px;
+}
+
+.company-add-page-header h1 {
+    margin: 0;
+
+    color: #1f2937;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+.company-add-page-header p {
+    margin: 6px 0 0;
+
+    color: #8a8f98;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.company-add-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e8e9ed;
+
+    border-radius: 9px;
+
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.03);
+}
+
+
+/* Card Header */
+
+.company-add-card-header {
+    padding: 22px 25px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.company-add-card-header h2 {
+    margin: 0;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: #252b35;
+}
+
+.company-add-card-header p {
+    margin: 5px 0 0;
+
+    font-size: 12px;
+
+    color: #9297a0;
+}
+
+
+/* =========================================================
+   TABS
+========================================================= */
+
+.company-tabs {
+    display: flex;
+    align-items: center;
+
+    padding: 0 25px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    background: #ffffff;
+}
+
+.company-tab {
+    position: relative;
+
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 18px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #858a92;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.company-tab:hover {
+    color: #20ad82;
+}
+
+.company-tab.active {
+    color: #20ad82;
+}
+
+.company-tab.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    bottom: -1px;
+
+    height: 2px;
+
+    background: #20ad82;
+}
+
+.company-tab-number {
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f0f2f4;
+
+    color: #777;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.company-tab.active .company-tab-number {
+    background: #e0f5ed;
+
+    color: #20ad82;
+}
+
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+.company-add-card-body {
+    padding: 25px;
+}
+
+
+/* =========================================================
+   TAB CONTENT
+========================================================= */
+
+.company-tab-content {
+    width: 100%;
+}
+
+
+/* =========================================================
+   FORM ROW
+========================================================= */
+
+.company-form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 24px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.company-form-group {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.company-form-group label {
+    margin-bottom: 8px;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    color: #424852;
+}
+
+.company-form-group label span {
+    margin-left: 3px;
+
+    color: #e05252;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+========================================================= */
+
+.company-form-group input,
+.company-form-group select,
+.company-form-group textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe2e7;
+
+    border-radius: 6px;
+
+    outline: none;
+
+    color: #303640;
+
+    font-size: 13px;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Input */
+
+.company-form-group input,
+.company-form-group select {
+    height: 42px;
+
+    padding: 0 13px;
+}
+
+
+/* Textarea */
+
+.company-form-group textarea {
+    padding: 12px 13px;
+
+    resize: vertical;
+
+    min-height: 100px;
+
+    line-height: 1.5;
+}
+
+
+/* Placeholder */
+
+.company-form-group input::placeholder,
+.company-form-group textarea::placeholder {
+    color: #a4a8ae;
+}
+
+
+/* Focus */
+
+.company-form-group input:focus,
+.company-form-group select:focus,
+.company-form-group textarea:focus {
+    border-color: #2fb488;
+
+    box-shadow:
+        0 0 0 2px rgba(47, 180, 136, 0.08);
+}
+
+
+/* Select */
+
+.company-form-group select {
+    cursor: pointer;
+
+    appearance: auto;
+}
+
+
+/* =========================================================
+   FULL WIDTH FIELD
+========================================================= */
+
+.company-full-field {
+    margin-bottom: 20px;
+}
+
+.company-role-tag-box {
+    min-height: 50px;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #dfe2e7;
+    border-radius: 6px;
+
+    padding: 10px 12px;
+
+    transition: all 0.2s ease;
+}
+
+.company-role-tag-box:focus-within {
+    border-color: #2fb488;
+    box-shadow: 0 0 0 2px rgba(47, 180, 136, 0.08);
+}
+
+.company-role-placeholder {
+    color: #a4a8ae;
+    font-size: 13px;
+}
+
+.company-role-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 6px 10px 6px 12px;
+    border-radius: 999px;
+
+    background: #ebf9f3;
+    border: 1px solid #cfeee0;
+
+    color: #1f7c5c;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.company-role-tag-remove {
+    width: 18px;
+    height: 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #dff3ea;
+    color: #1d7d5f;
+
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+
+    transition: all 0.15s ease;
+}
+
+.company-role-tag-remove:hover {
+    background: #cfeee0;
+    color: #0f5f47;
+}
+
+
+/* =========================================================
+   EMPTY FIELD
+========================================================= */
+
+.company-empty-field {
+    visibility: hidden;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.company-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-top: 20px;
+
+    margin-top: 10px;
+
+    border-top: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   BACK / CANCEL BUTTON
+========================================================= */
+
+.company-back-btn {
+    height: 40px;
+
+    min-width: 95px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 18px;
+
+    border: 1px solid #d9dce1;
+
+    border-radius: 6px;
+
+    background: #ffffff;
+
+    color: #555;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.company-back-btn:hover {
+    background: #f6f7f8;
+
+    color: #333;
+}
+
+
+/* =========================================================
+   NEXT BUTTON
+========================================================= */
+
+.company-next-btn {
+    height: 40px;
+
+    min-width: 110px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #20ad82;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.company-next-btn:hover {
+    background: #168f6b;
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+========================================================= */
+
+.company-save-btn {
+    height: 40px;
+
+    min-width: 140px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #20ad82;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.company-save-btn:hover {
+    background: #168f6b;
+}
+
+.company-save-btn:active,
+.company-next-btn:active {
+    transform: translateY(1px);
+}
+
+.company-save-btn:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .company-add-header-links {
+        gap: 15px;
+    }
+
+    .company-add-search {
+        width: 230px;
+    }
+
+    .company-add-page-container {
+        padding: 25px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .company-add-header-links {
+        display: none;
+    }
+
+    .company-form-row {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    .company-empty-field {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .company-add-top-header {
+        padding: 0 15px;
+    }
+
+    .company-add-search {
+        width: 180px;
+    }
+
+    .company-add-page-container {
+        padding: 20px 15px;
+    }
+
+    .company-add-card-body {
+        padding: 18px;
+    }
+
+    .company-tabs {
+        padding: 0 10px;
+
+        overflow-x: auto;
+    }
+
+    .company-tab {
+        white-space: nowrap;
+
+        padding: 0 12px;
+    }
+
+    .company-form-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .company-save-btn,
+    .company-next-btn,
+    .company-back-btn {
+        width: 100%;
+    }
+
+}

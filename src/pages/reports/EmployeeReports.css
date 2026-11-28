@@ -1,0 +1,306 @@
+/* =========================================================
+   REPORT SUMMARY
+========================================================= */
+
+.report-summary-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 14px;
+}
+
+.report-summary-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 8px;
+}
+
+.summary-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+}
+
+.total-icon {
+    background: #eef4ff;
+}
+
+.active-icon {
+    background: #e4f8ef;
+}
+
+.inactive-icon {
+    background: #fff1f1;
+}
+
+.new-icon {
+    background: #fff7e6;
+}
+
+.report-summary-card p {
+    margin: 0;
+
+    color: #858a92;
+
+    font-size: 10px;
+}
+
+.report-summary-card h2 {
+    margin: 4px 0 0;
+
+    color: #272b30;
+
+    font-size: 20px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   REPORT FILTER
+   Same visual style as EmployeeList
+========================================================= */
+
+.report-filter-section {
+    flex-wrap: wrap;
+
+    margin-bottom: 14px;
+}
+
+.report-select {
+    appearance: auto;
+
+    min-width: 145px;
+
+    padding: 0 10px;
+}
+
+.report-date-input {
+    height: 38px;
+
+    min-width: 145px;
+
+    padding: 0 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    outline: none;
+
+    color: #444;
+
+    font-size: 12px;
+}
+
+.report-date-input:focus {
+    border-color: #cfd3d8;
+}
+
+.report-reset-btn {
+    height: 38px;
+
+    padding: 0 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e3e7;
+
+    border-radius: 6px;
+
+    color: #666;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.report-reset-btn:hover {
+    background: #fafafa;
+
+    border-color: #cfd3d8;
+}
+
+
+/* =========================================================
+   REPORT TABLE HEADER
+========================================================= */
+
+.report-table-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 15px 16px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.report-table-header h3 {
+    margin: 0;
+
+    color: #272b30;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.report-table-header p {
+    margin: 4px 0 0;
+
+    color: #9a9da2;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   REPORT TABLE
+========================================================= */
+
+.report-table-responsive {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.employee-report-table {
+    min-width: 850px;
+}
+
+.employee-report-table thead th {
+    height: 45px;
+}
+
+.employee-report-table tbody tr {
+    height: 62px;
+}
+
+
+/* =========================================================
+   INACTIVE STATUS
+========================================================= */
+
+.report-inactive-status {
+    background: #fff1f1 !important;
+
+    color: #d45b5b !important;
+}
+
+
+/* =========================================================
+   DISABLED PAGINATION
+========================================================= */
+
+.employee-pagination button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   PRINT
+========================================================= */
+
+@media print {
+
+    .employee-sidebar,
+    .employee-top-header,
+    .employee-page-actions,
+    .report-filter-section,
+    .employee-table-footer {
+        display: none !important;
+    }
+
+    .employee-main {
+        width: 100% !important;
+    }
+
+    .employee-page-container {
+        padding: 20px;
+    }
+
+    .report-summary-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .employee-table-card {
+        border: none;
+
+        box-shadow: none;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .report-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .report-filter-section {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .report-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .report-date-input,
+    .report-select {
+        flex: 1;
+
+        min-width: 160px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .report-summary-card {
+        padding: 14px;
+    }
+
+    .report-table-header {
+        padding: 13px;
+    }
+
+}
