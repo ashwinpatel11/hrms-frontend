@@ -1,7 +1,16 @@
+
 import axios from "axios";
 
+let baseURL;
+
+if (process.env.NODE_ENV === "production") {
+    baseURL = "https://hrms-backend-l86o.onrender.com";
+} else {
+    baseURL = "http://localhost:8080";
+}
+
 const api = axios.create({
-    baseURL: "http://localhost:8080"
+    baseURL: baseURL
 });
 
 api.interceptors.request.use((config) => {
@@ -10,7 +19,6 @@ api.interceptors.request.use((config) => {
 
     if (token) {
         config.headers.Authorization = "Bearer " + token;
-        console.log("tkn  "+token);
     }
 
     return config;
