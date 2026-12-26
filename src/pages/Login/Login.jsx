@@ -10,58 +10,69 @@ function Login() {
     const [showPassword, setShowPassword] = useState(false);
     const [rememberMe, setRememberMe] = useState(false);
 
-    const handleLogin = (e) => {
+    
+const handleLogin = async (e) => {
 
-        e.preventDefault();
+    e.preventDefault();
 
-        if (!email) {
-            alert("Please enter email");
-            return;
-        }
+    if (!email.trim()) {
+        alert("Please enter email");
+        return;
+    }
 
-        if (!password) {
-            alert("Please enter password");
-            return;
-        }
-        let baseURL;
-        if (process.env.NODE_ENV === "production") {
-            baseURL = "https://hrms-backend-l86o.onrender.com";
-        } else {
-            baseURL = "http://localhost:8080";
-        }
+    if (!password) {
+        alert("Please enter password");
+        return;
+    }
+
+    const request = {
+        email: email.trim(),
+        password: password
+    };
+
+    try {
 
         console.log("Environment:", process.env.NODE_ENV);
-        console.log("API URL:", baseURL + "/auth/login");
+        console.log("API URL:", api.defaults.baseURL + "/auth/login");
+        console.log("Login Request:", { email: request.email });
 
-        axios.post(baseURL + "/auth/login", {
-            email: email,
-            password: password
-        }).then((response) => {
-            if (response.data) {
-                console.log("login process");
-                if (response.data.token) {
-                    localStorage.setItem("token", response.data.token);
-                    localStorage.setItem("username", response.data.username);
-                    localStorage.setItem("role", response.data.role);
-                    console.log("hi " + response.data.token);
-                    window.location = "/dashboard";
-                }
-                else if (!response.data.success) {
-                    console.log("token not get "+ response.data.message);
-                    alert("token error Username or Password");
-                }
+        const response = await api.post("/auth/login", request);
 
-            }
-        })
-            .catch((error) => {
+        console.log("Login Response:", response.data);
 
-                console.log("data not get "+error);
-                alert("data not get Username or Password");
-            });
+        if (response.data && response.data.token) {
+            localStorage.setItem("token", response.data.token);
+            localStorage.setItem("username", response.data.username);
+            localStorage.setItem("role", response.data.role);
+            console.log("Login successful");
+            window.location.href = "/dashboard";
 
+        } else {
+            console.log("Token not received:", response.data);
+            alert( response.data?.message ||"Login failed: Token not received");
+        }
 
+    } catch (error) {
+        console.error("Login Error:", error);
+        console.error("Error Message:", error.message);
+        console.error("Status:", error.response?.status);
+        console.error("Error Response:", error.response?.data);
 
-    };
+        if (error.response) {
+
+            alert(error.response.data?.message ||"Login failed. Status: " + error.response.status);
+
+        } else if (error.request) {
+
+            alert("Backend server not responding.");
+
+        } else {
+
+            alert("Error: " + error.message);
+        }
+    }
+};
+
 
     return (
 
