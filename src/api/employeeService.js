@@ -1,5 +1,6 @@
 import api from "./api";
 
+
 export const getAllEmployees = () => {
     return api.get("/user/getAllUsers");
 };
