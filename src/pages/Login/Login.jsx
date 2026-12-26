@@ -23,44 +23,35 @@ function Login() {
             alert("Please enter password");
             return;
         }
-
-
         let baseURL;
-
         if (process.env.NODE_ENV === "production") {
             baseURL = "https://hrms-backend-l86o.onrender.com";
         } else {
             baseURL = "http://localhost:8080";
         }
-        console.log("login baseURL:", baseURL);
-        const request = {
-            email: email,
-            password: password
-        };
 
-        console.log("Login Request:", request);
+        console.log("Environment:", process.env.NODE_ENV);
+        console.log("API URL:", baseURL + "/auth/login");
+
         axios.post(baseURL + "/auth/login", {
-
             email: email,
             password: password
-
-        })
-            .then((response) => {
-                if (response.data) {
-                    console.log("login process");
-                    if (response.data.token) {
-                        localStorage.setItem("token", response.data.token);
-                        localStorage.setItem("username", response.data.username);
-                        localStorage.setItem("role", response.data.role);
-                        console.log("hi " + response.data.token);
-                        window.location = "/dashboard";
-                    }
-                    else if (!response.data.success) {
-                        alert("Invalid Username or Password");
-                    }
-
+        }).then((response) => {
+            if (response.data) {
+                console.log("login process");
+                if (response.data.token) {
+                    localStorage.setItem("token", response.data.token);
+                    localStorage.setItem("username", response.data.username);
+                    localStorage.setItem("role", response.data.role);
+                    console.log("hi " + response.data.token);
+                    window.location = "/dashboard";
                 }
-            })
+                else if (!response.data.success) {
+                    alert("Invalid Username or Password");
+                }
+
+            }
+        })
             .catch((error) => {
 
                 console.log(error);
