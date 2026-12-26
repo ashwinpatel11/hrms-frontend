@@ -24,13 +24,24 @@ function Login() {
             return;
         }
 
+        
+let baseURL;
+   
+if (process.env.NODE_ENV === "production") {
+    baseURL = "https://hrms-backend-l86o.onrender.com";
+    console.log("Production baseURL:", baseURL);
+} else {
+    baseURL = "http://localhost:8080";
+    console.log("Development baseURL:", baseURL);
+}
+
         const request = {
             email: email,
             password: password
         };
 
         console.log("Login Request:", request);
-        axios.post("http://localhost:8080/auth/login", {
+        axios.post(baseURL + "/auth/login", {
 
             email: email,
             password: password
