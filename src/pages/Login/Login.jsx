@@ -47,7 +47,7 @@ function Login() {
                     window.location = "/dashboard";
                 }
                 else if (!response.data.success) {
-                    alert("Invalid Username or Password");
+                    alert("token error Username or Password");
                 }
 
             }
@@ -55,7 +55,7 @@ function Login() {
             .catch((error) => {
 
                 console.log(error);
-                alert("Invalid Username or Password");
+                alert("data not get Username or Password");
             });
 
 
