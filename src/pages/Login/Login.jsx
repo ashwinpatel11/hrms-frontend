@@ -1,6 +1,6 @@
+import axios from "axios";
 import React, { useState } from "react";
 import "./Login.css";
-import api from "../../api/api";
 
 
 function Login() {
@@ -10,60 +10,67 @@ function Login() {
     const [showPassword, setShowPassword] = useState(false);
     const [rememberMe, setRememberMe] = useState(false);
 
-   
-const handleLogin = async (e) => {
+    const handleLogin = (e) => {
 
-    e.preventDefault();
+        e.preventDefault();
 
-    if (!email.trim()) {
-        alert("Please enter email");
-        return;
-    }
-
-    if (!password) {
-        alert("Please enter password");
-        return;
-    }
-
-    const request = {
-        email: email.trim(),
-        password: password
-    };
-
-    try {
-
-        console.log("Environment:", process.env.NODE_ENV);
-        console.log("API URL:", api.defaults.baseURL + "/auth/login");
-        console.log("Login Request:", { email: request.email });
-
-        const response = await api.post("/auth/login", request);
-
-        console.log("Login Response:", response.data);
-
-        if (response.data && response.data.token) {
-
-            localStorage.setItem("token", response.data.token);
-            localStorage.setItem("username", response.data.username);
-            localStorage.setItem("role", response.data.role);
-            console.log("Login successful");
-            window.location.href = "/dashboard";
-
-        } else {
-
-            console.log("Token not received:", response.data);
-            alert(response.data?.message ||"Login failed: Token not received");
+        if (!email) {
+            alert("Please enter email");
+            return;
         }
 
-    } catch (error) {
+        if (!password) {
+            alert("Please enter password");
+            return;
+        }
 
-        console.error("Login Error:", error);
-        console.error("Error Message:", error.message);
-        console.error("Status:", error.response?.status);
-        console.error("Error Response:", error.response?.data);
-    
-    }
-};
+        const request = {
+            email: email,
+            password: password
+        };
 
+        console.log("Login Request:", request);
+
+        let baseURL;
+
+        if (process.env.NODE_ENV === "production") {
+            baseURL = "https://hrms-backend-l86o.onrender.com";
+        } else {
+            baseURL = "http://localhost:8080";
+        }
+
+        console.log("Environment:", process.env.NODE_ENV);
+        console.log("API URL:", baseURL + "/auth/login");
+
+        axios.post(baseURL + "/auth/login", {
+            email: email,
+            password: password
+        })
+            .then((response) => {
+                if (response.data) {
+                    console.log("login process");
+                    if (response.data.token) {
+                        localStorage.setItem("token", response.data.token);
+                        localStorage.setItem("username", response.data.username);
+                        localStorage.setItem("role", response.data.role);
+                        console.log("hi " + response.data.token);
+                        window.location = "/dashboard";
+                    }
+                    else if (!response.data.success) {
+                        alert("Invalid Username or Password");
+                    }
+
+                }
+            })
+            .catch((error) => {
+
+                console.log(error);
+                alert("Invalid Username or Password");
+            });
+
+
+
+    };
 
     return (
 
