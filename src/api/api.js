@@ -5,7 +5,7 @@ let baseURL;
     console.log("Current NODE_ENV:", process.env.NODE_ENV);
 
 if (process.env.NODE_ENV === "production") {
-    baseURL = "https://hrms-frontend-xe2x.onrender.com";
+    baseURL = "https://hrms-backend-l86o.onrender.com";
     console.log("Production baseURL:", baseURL);
 } else {
     baseURL = "http://localhost:8080";
