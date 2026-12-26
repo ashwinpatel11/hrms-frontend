@@ -47,6 +47,7 @@ function Login() {
                     window.location = "/dashboard";
                 }
                 else if (!response.data.success) {
+                    console.log("token not get "+error);
                     alert("token error Username or Password");
                 }
 
@@ -54,7 +55,7 @@ function Login() {
         })
             .catch((error) => {
 
-                console.log(error);
+                console.log("data not get "+error);
                 alert("data not get Username or Password");
             });
 
