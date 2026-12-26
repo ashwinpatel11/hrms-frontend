@@ -1,6 +1,7 @@
 import api from "./api";
 
 export const getAllEmployees = () => {
+    console.log(api +" users");
     return api.get("/user/getAllUsers");
 };
 
@@ -111,6 +112,7 @@ export const getSingleCompany = (id) => {
 };
 
 export const getAllCompanies = () => {
+      console.log(api +" company");
     return api.get("/company");
 };
 export const getCompany = (id) => {
