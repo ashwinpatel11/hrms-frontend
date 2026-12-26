@@ -1,6 +1,6 @@
-import axios from "axios";
 import React, { useState } from "react";
 import "./Login.css";
+import api from "../../api/api";
 
 
 function Login() {
@@ -10,7 +10,7 @@ function Login() {
     const [showPassword, setShowPassword] = useState(false);
     const [rememberMe, setRememberMe] = useState(false);
 
-    
+   
 const handleLogin = async (e) => {
 
     e.preventDefault();
@@ -41,6 +41,7 @@ const handleLogin = async (e) => {
         console.log("Login Response:", response.data);
 
         if (response.data && response.data.token) {
+
             localStorage.setItem("token", response.data.token);
             localStorage.setItem("username", response.data.username);
             localStorage.setItem("role", response.data.role);
@@ -48,28 +49,18 @@ const handleLogin = async (e) => {
             window.location.href = "/dashboard";
 
         } else {
+
             console.log("Token not received:", response.data);
-            alert( response.data?.message ||"Login failed: Token not received");
+            alert(response.data?.message ||"Login failed: Token not received");
         }
 
     } catch (error) {
+
         console.error("Login Error:", error);
         console.error("Error Message:", error.message);
         console.error("Status:", error.response?.status);
         console.error("Error Response:", error.response?.data);
-
-        if (error.response) {
-
-            alert(error.response.data?.message ||"Login failed. Status: " + error.response.status);
-
-        } else if (error.request) {
-
-            alert("Backend server not responding.");
-
-        } else {
-
-            alert("Error: " + error.message);
-        }
+    
     }
 };
 
