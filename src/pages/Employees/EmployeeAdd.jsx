@@ -44,7 +44,7 @@ function EmployeeAdd() {
                 })
                 .catch((error) => {
                     console.log("Get Employee Error:", error);
-                    alert("Unable to getSingle Employee details");
+                    alert("Unable to getSingle Employee details in emp add page");
                 });
 
         } else {
