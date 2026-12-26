@@ -164,7 +164,7 @@ function Sidebar() {
             .catch((error) => {
                 console.log("Get Employee Error:", error);
                 setUserLoading(false);
-                alert("Unable to get employee details");
+               // alert("Unable to get employee details");
             });
     }, []);
 

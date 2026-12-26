@@ -44,7 +44,7 @@ function EmployeeAdd() {
                 })
                 .catch((error) => {
                     console.log("Get Employee Error:", error);
-                    alert("Unable to get employee details");
+                   // alert("Unable to get employee details");
                 });
 
         } else {
