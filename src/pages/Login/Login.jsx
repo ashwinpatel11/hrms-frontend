@@ -24,17 +24,15 @@ function Login() {
             return;
         }
 
-        
-let baseURL;
-   
-if (process.env.NODE_ENV === "production") {
-    baseURL = "https://hrms-backend-l86o.onrender.com";
-    console.log("Production baseURL:", baseURL);
-} else {
-    baseURL = "http://localhost:8080";
-    console.log("Development baseURL:", baseURL);
-}
 
+        let baseURL;
+
+        if (process.env.NODE_ENV === "production") {
+            baseURL = "https://hrms-frontend-xe2x.onrender.com";
+        } else {
+            baseURL = "http://localhost:8080";
+        }
+        console.log("login baseURL:", baseURL);
         const request = {
             email: email,
             password: password
